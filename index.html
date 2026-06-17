@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Game Recargas Nicaragua</title>
+<title>GameCoins Nicaragua</title>
 
 <style>
 *{
@@ -22,15 +22,14 @@ header{
     background:#111827;
     padding:20px;
     text-align:center;
-    box-shadow:0 2px 10px rgba(0,0,0,0.5);
+    box-shadow:0 2px 15px rgba(0,0,0,0.5);
+    position:sticky;
+    top:0;
 }
 
 header h1{
     color:#00ffcc;
-}
-
-nav{
-    margin-top:10px;
+    margin-bottom:10px;
 }
 
 nav a{
@@ -38,125 +37,228 @@ nav a{
     text-decoration:none;
     margin:0 15px;
     font-weight:bold;
+    transition:0.3s;
 }
 
 nav a:hover{
     color:#00ffcc;
 }
 
-section{
-    padding:50px 20px;
-    text-align:center;
-}
-
 .hero{
+    text-align:center;
     padding:80px 20px;
 }
 
 .hero h2{
-    font-size:40px;
+    font-size:42px;
     color:#00ffcc;
+    margin-bottom:15px;
 }
 
 .hero p{
-    margin-top:15px;
-    font-size:18px;
+    font-size:20px;
+    margin-bottom:15px;
 }
 
 .btn{
     display:inline-block;
-    margin-top:20px;
-    padding:12px 25px;
     background:#00ffcc;
     color:black;
+    padding:12px 25px;
+    border-radius:10px;
     text-decoration:none;
-    border-radius:8px;
     font-weight:bold;
+    margin-top:15px;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:30px;
+    color:#00ffcc;
+}
+
+.tabla{
+    width:90%;
+    max-width:700px;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+.tabla th,
+.tabla td{
+    border:1px solid #00ffcc;
+    padding:12px;
+    text-align:center;
+}
+
+.tabla th{
+    background:#00ffcc;
+    color:black;
 }
 
 .productos{
     display:flex;
     justify-content:center;
     flex-wrap:wrap;
-    gap:20px;
+    gap:25px;
 }
 
 .card{
-    background:#1e293b;
-    padding:20px;
+    width:260px;
+    background:#111827;
     border-radius:15px;
-    width:250px;
+    padding:20px;
     box-shadow:0 0 15px rgba(0,255,204,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
 }
 
 .card h3{
     color:#00ffcc;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin:8px 0;
+}
+
+.contacto{
+    text-align:center;
+}
+
+.contacto p{
+    font-size:20px;
+    margin:10px 0;
 }
 
 footer{
     background:#111827;
     text-align:center;
     padding:20px;
+    margin-top:30px;
 }
 </style>
-</head>
 
+</head>
 <body>
 
 <header>
-    <h1>🎮 Game Recargas Nicaragua 🎮</h1>
+    <h1>🎮 GameCoins Nicaragua 🎮</h1>
+
     <nav>
         <a href="#inicio">Inicio</a>
+        <a href="#precios">Precios</a>
         <a href="#productos">Productos</a>
         <a href="#contacto">Contacto</a>
     </nav>
 </header>
 
 <section id="inicio" class="hero">
-    <h2>Las mejores recargas para tus juegos favoritos</h2>
-    <p>Free Fire, Roblox, COD Mobile y más.</p>
+
+    <h2>Recargas para tus juegos favoritos</h2>
+
+    <p>🔥 Free Fire | 🎯 Call of Duty Mobile | 🟦 Roblox | ⚡ Fortnite</p>
+
+    <p><strong>1 Córdoba = 2 Monedas del Juego</strong></p>
+
     <a href="#productos" class="btn">Ver Recargas</a>
+
+</section>
+
+<section id="precios">
+
+    <h2 class="titulo">💎 Tabla de Conversión</h2>
+
+    <table class="tabla">
+        <tr>
+            <th>Precio (C$)</th>
+            <th>Monedas del Juego</th>
+        </tr>
+        <tr>
+            <td>C$50</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>C$100</td>
+            <td>200</td>
+        </tr>
+        <tr>
+            <td>C$250</td>
+            <td>500</td>
+        </tr>
+        <tr>
+            <td>C$500</td>
+            <td>1000</td>
+        </tr>
+        <tr>
+            <td>C$1000</td>
+            <td>2000</td>
+        </tr>
+    </table>
+
 </section>
 
 <section id="productos">
-    <h2>🔥 Productos 🔥</h2>
-    <br>
+
+    <h2 class="titulo">🎮 Productos Disponibles</h2>
 
     <div class="productos">
 
         <div class="card">
-            <h3>Free Fire</h3>
-            <p>100 Diamantes - C$40</p>
-            <p>310 Diamantes - C$120</p>
-            <p>520 Diamantes - C$180</p>
+            <h3>🎯 Call of Duty Mobile</h3>
+            <p>C$50 → 100 CP</p>
+            <p>C$250 → 500 CP</p>
+            <p>C$500 → 1000 CP</p>
+            <p>C$1000 → 2000 CP</p>
         </div>
 
         <div class="card">
-            <h3>Roblox</h3>
-            <p>80 Robux - C$40</p>
-            <p>400 Robux - C$180</p>
-            <p>800 Robux - C$350</p>
+            <h3>🔥 Free Fire</h3>
+            <p>C$50 → 100 Diamantes</p>
+            <p>C$250 → 500 Diamantes</p>
+            <p>C$500 → 1000 Diamantes</p>
+            <p>C$1000 → 2000 Diamantes</p>
         </div>
 
         <div class="card">
-            <h3>COD Mobile</h3>
-            <p>80 CP - C$40</p>
-            <p>420 CP - C$200</p>
-            <p>880 CP - C$400</p>
+            <h3>🟦 Roblox</h3>
+            <p>C$50 → 100 Robux</p>
+            <p>C$250 → 500 Robux</p>
+            <p>C$500 → 1000 Robux</p>
+            <p>C$1000 → 2000 Robux</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Fortnite</h3>
+            <p>C$50 → 100 V-Bucks</p>
+            <p>C$250 → 500 V-Bucks</p>
+            <p>C$500 → 1000 V-Bucks</p>
+            <p>C$1000 → 2000 V-Bucks</p>
         </div>
 
     </div>
+
 </section>
 
-<section id="contacto">
-    <h2>📱 Contacto</h2>
-    <br>
+<section id="contacto" class="contacto">
+
+    <h2 class="titulo">📱 Contacto</h2>
+
     <p>WhatsApp: 8847-7489</p>
     <p>Atención rápida y segura.</p>
+    <p>Horarios: 8:00 AM - 8:00 PM</p>
+
 </section>
 
 <footer>
-    <p>© 2026 Game Recargas Nicaragua</p>
+    <p>© 2026 GameCoins Nicaragua | Todos los derechos reservados</p>
 </footer>
 
 </body>
